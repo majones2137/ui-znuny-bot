@@ -1,0 +1,20 @@
+services:
+  api:
+    build: ./backend
+    restart: unless-stopped
+    environment:
+      - JWT_SECRET=zmien-to-na-dlugi-losowy-ciag
+      - UI_PASSWORD=admin123
+    volumes:
+      - api_data:/app/data
+
+  ui:
+    build: ./frontend
+    restart: unless-stopped
+    ports:
+      - "80:80"
+    depends_on:
+      - api
+
+volumes:
+  api_data:

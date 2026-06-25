@@ -1,0 +1,9 @@
+{
+  "profiles": {
+    "dawid": { "login": "", "password": "" },
+    "wojtek": { "login": "", "password": "" }
+  },
+  "refreshInterval": 10,
+  "targetQueue": "",
+  "keywords": ["gwarancja"]
+}
